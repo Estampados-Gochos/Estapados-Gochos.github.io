@@ -1,0 +1,32 @@
+body,html{
+    font-family: Arial, Helvetica, sans-serif;
+height: 100%;
+width: 100vw;
+display: flex;
+justify-content: center;
+align-items: center;
+background: url(fondo.jpeg.jpeg) center center; 
+background-size: cover;
+}
+.contenedor{
+    text-align: center;
+    padding: 10px;
+background-color: #fffbe6;
+border-radius: 100px;
+box-shadow: 0 6px 9px rgba(0, 0, 0, 0.1);
+}
+ .boton-redireccion{
+    background-color: rgb(61, 173, 108);
+    color: white;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: backgroud-color 0.3s;
+ }
+ .boton-redireccion:hover{
+    background-color: #104b2a;
+ }
+ 
